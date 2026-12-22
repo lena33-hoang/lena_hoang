@@ -51,14 +51,17 @@ Develop and coordinate HVAC system designs using Revit while gaining experience 
 </p><!-- Optional center logo. Uncomment after adding the image to the site.
 <img src="{{ '/tutor-logo.png' | relative_url }}" width="160" alt="ERAU Academic Advancement Center logo">
 --><p>
-I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynamics, and Engineering Drawings. I help students turn sketches into free-body diagrams and use them to reason through forces, moments, and support reactions.
+I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynamics, and Engineering Drawings. 
 </p><p>
 <a href="{{ '/tutor/' | relative_url }}">View More →</a>
 </p><hr><p>
 <strong>HDR Architecture & Engineering Inc.</strong><br>
+  
 <em>Mechanical Engineering Intern | May 2026 – August 2026</em>
+  
 </p><img src="HDR logo.png" width="160"><p>
 Designed HVAC systems using Revit and collaborated with multidisciplinary teams to develop Building Information Models (BIM) for commercial building projects.
+  
 </p><p>
 <a href="{{ '/HDR' | relative_url }}">View More →</a>
 </p><hr><p>
