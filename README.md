@@ -54,9 +54,14 @@ Develop and coordinate HVAC system designs using Revit while gaining experience 
 I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynamics, and Engineering Drawings. 
 </p><p>
 <a href="{{ '/tutor/' | relative_url }}">View More →</a>
-</p><hr><p>
   
+</p>
+
+<hr>
+
 <p>
+  
+
 <strong>HDR Architecture & Engineering Inc.</strong><br>
 <em>Mechanical Engineering Intern | May 2026 – August 2026</em>
 </p>
