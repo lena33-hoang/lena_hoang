@@ -55,28 +55,53 @@ I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynam
 </p><p>
 <a href="{{ '/tutor/' | relative_url }}">View More →</a>
 </p><hr><p>
+  
+<p>
 <strong>HDR Architecture & Engineering Inc.</strong><br>
-  
 <em>Mechanical Engineering Intern | May 2026 – August 2026</em>
-  
-</p><img src="HDR logo.png" width="160"><p>
+</p>
+
+<img src="HDR logo.png" width="160">
+
+<p>
 Designed HVAC systems using Revit and collaborated with multidisciplinary teams to develop Building Information Models (BIM) for commercial building projects.
-  
-</p><p>
+</p>
+
+<p>
 <a href="{{ '/HDR' | relative_url }}">View More →</a>
-</p><hr><p>
+</p>
+
+<hr>
+
+<p>
 <strong>XDLab</strong><br>
 <em>Undergraduate Researcher | September 2025 – May 2026</em>
-</p><img src="XDLab Logo.png" width="160"><p>
+</p>
+
+<img src="XDLab Logo.png" width="160">
+
+<p>
 Conducted computational research on orbital debris dynamics and developed simulation tools for the Yarkovsky Effect Project.
-</p><p>
+</p>
+
+<p>
 <a href="{{ '/XDLab' | relative_url }}">View More →</a>
-</p><hr><p>
+</p>
+
+<hr>
+
+<p>
 <strong>ERAU Hunt Library</strong><br>
 <em>Library Technician | March 2025 – Present</em>
-</p><img src="HuntLib logo.png" width="160"><p>
+</p>
+
+<img src="HuntLib logo.png" width="160">
+
+<p>
 Provided technical support and managed library resources while assisting students and faculty.
-</p><p>
+</p>
+
+<p>
 <a href="{{ '/HuntLib' | relative_url }}">View More →</a>
 </p>
 
