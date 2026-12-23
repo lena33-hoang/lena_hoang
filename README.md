@@ -51,10 +51,12 @@ Develop and coordinate HVAC system designs using Revit while gaining experience 
 </p>
 
 <img src="AAC logo.png" width="160">
-<img src="{{ '/tutor-logo.png' | relative_url }}" width="160" alt="ERAU Academic Advancement Center logo">
---><p>
+
+<p>
 I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynamics, and Engineering Drawings. 
-</p><p>
+</p>
+
+<p>
 <a href="{{ '/tutor/' | relative_url }}">View More →</a>
   
 </p>
