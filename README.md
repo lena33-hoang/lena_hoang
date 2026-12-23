@@ -48,7 +48,9 @@ Develop and coordinate HVAC system designs using Revit while gaining experience 
 <p>
 <strong>ERAU Academic Advancement Center</strong><br>
 <em>Engineering Sciences Tutor | August 2026 – Present</em>
-</p><!-- Optional center logo. Uncomment after adding the image to the site.
+</p>
+
+<img src="AAC logo.png" width="160">
 <img src="{{ '/tutor-logo.png' | relative_url }}" width="160" alt="ERAU Academic Advancement Center logo">
 --><p>
 I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynamics, and Engineering Drawings. 
