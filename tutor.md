@@ -21,26 +21,29 @@ The Academic Advancement Center offers peer tutoring at Embry-Riddle Aeronautica
 
 ## MY RESPONSIBILITIES ##
 
-- **Individual and Group Tutoring**:
-   I tailor one-on-one sessions to the step a student finds difficult. In group sessions, I ask students to compare their diagrams and explain why they chose a particular approach.
+I tutor students one-on-one and in groups. In individual sessions, I ask students to show me where they got stuck. In groups, I have students compare their directions of approach with the results and explain the choices they made.
 
-- **Engineering Mechanics**:
-   I guide students through drawing free-body diagrams, identifying support reactions, and taking moments. In Solid Mechanics, we use the internal forces in a structural member to determine the stresses it carries.
+- **Statics**:
+   I help students analyze the forces and torques acting on bodies in equilibrium, whether at rest or moving in a straight line at constant velocity without rotating. We draw a free-body diagram, identify the loads and support reactions, and choose a point about which to sum moments to solve for an unknown force.
 
-- **Independent Problem-Solving**:
-   I ask students to predict how a system will behave and check whether their calculations agree with that prediction. This gives them a way to evaluate their own work on assignments and exams.
+- **Solid Mechanics**:
+   I guide students through how solid bodies stretch, bend, and fail under load. For example, we compare a rod in tension with a beam in bending to see why the stress is distributed differently. Students use those stress distributions to explain where yielding or fracture may begin.
+
+- **Dynamics**:
+   I help students describe how an object or system moves and identify the forces that cause its motion to change. We use kinematics to connect position, velocity, and acceleration, then apply Newton’s laws to relate forces to linear acceleration and torques to angular acceleration.
+
+- **Engineering Drawings**:
+   I help students draft engineering drawings and build 3D part models in **CATIA V5** and **SolidWorks**. We work from a dimensioned sketch to a constrained model, then choose drawing views and dimensions that give someone else enough information to reproduce the part.
 
 ## CERTIFICATION ##
 
 I earned my **CRLA Level 1 Tutor Certificate**.
 
-## FEATURED TUTORING EXAMPLE ##
-
-**Statics — Support Reactions in a Simply Supported Beam**
+<img src="{{ '/CRLA.png' | relative_url }}" width="180" 
 
 ---
 
-### The Engineering Question
+### Tutoring Sample
 
 Imagine a beam supported at both ends, with a single downward load at its midpoint. If the load moves toward the left support, how do the two support reactions change?
 
@@ -54,7 +57,7 @@ To check the result, I would ask what happens when the load sits directly over t
 
 ### SKILLS DEMONSTRATED
 
-Free-Body Diagrams, Structural Analysis, Engineering Drawing Interpretation, Technical Communication, Peer Mentoring, Group Instruction
+Technical Communication, Collaborative Problem-Solving, Verification of Engineering Calculations, CAD Modeling and Drafting (CATIA V5 and SolidWorks), Technical Mentoring
 
 ---
 
