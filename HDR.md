@@ -167,8 +167,9 @@ HVAC System Design, Air Distribution, Duct Sizing, Ductwork Routing, BIM Coordin
 
 <hr>
 
-<p align="center">
 
+<p align="center">
+<a href="{{ '/tutor' | relative_url }}">← Previous Experience</a>
 &nbsp;&nbsp;&nbsp;
 <a href="{{ '/' | relative_url }}">Back to Portfolio</a>
 &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
