@@ -122,6 +122,20 @@ Provided technical support and managed library resources while assisting student
 <hr>
 
 <p>
+<strong>Human Reaction Time Measurement Project</strong>
+</p>
+
+<p>
+I built a servo-operated drop-and-catch rig, used an accelerometer to detect the reaction time, a touch sensor to detect hand contact, and a force-sensing resistor to track grip during the catch to determine the time a person react to a falling stick.
+</p>
+
+<p>
+<a href="{{ '/ReactionTime/' | relative_url }}"><strong>View Project →</strong></a>
+</p>
+
+<hr>
+
+<p>
 <strong>Mandrel Centering Guide - Medical Manufacturing Project</strong>
 </p>
 
