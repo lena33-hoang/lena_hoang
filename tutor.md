@@ -42,11 +42,11 @@ I earned my **CRLA Level 1 Tutor Certificate**.
 </p>
 ---
 
-### Tutoring Sample
+### Sample question
 
 Imagine a beam supported at both ends, with a single downward load at its midpoint. If the load moves toward the left support, how do the two support reactions change?
 
-### My Tutoring Approach
+#### My Tutoring Approach
 
 I would start by asking the student to sketch the beam and predict which reaction increases. Then we could take moments about the left support. As the load moves left, its moment arm gets shorter, so the right support supplies less upward force.
 
