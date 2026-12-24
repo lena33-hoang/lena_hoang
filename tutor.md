@@ -10,7 +10,7 @@
 *August 2026 – Present*
 
 <p align="left">
-<img src="/tutoring.png" width="180" 
+<img src="tutoring.png" width="180" 
 </p>
 
 
@@ -37,8 +37,9 @@ I tutor students one-on-one and in groups. In individual sessions, I ask student
 ## CERTIFICATION ##
 
 I earned my **CRLA Level 1 Tutor Certificate**.
+
 <p align="left">
-<img src="CRLA.png" width="250"  
+<img src="CRLA.png" width="250">
 </p>
 ---
 
