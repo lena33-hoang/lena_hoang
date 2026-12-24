@@ -57,7 +57,7 @@ I lead individual and group tutoring sessions in Statics, Solid Mechanics, Dynam
 </p>
 
 <p>
-<a href="{{ '/tutor/' | relative_url }}">View More →</a>
+<a href="{{ '/tutor' | relative_url }}">View More →</a>
   
 </p>
 
