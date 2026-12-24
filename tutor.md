@@ -1,10 +1,6 @@
----
-title: Engineering Sciences Tutor
-permalink: /tutor/
----
 
 <p align="center">
-<img src="{{ '/tutor logo.png' | relative_url }}" width="180" 
+<img src="{{ '/AAC logo.png' | relative_url }}" width="180" 
 </p>
 -->
 
@@ -21,7 +17,7 @@ permalink: /tutor/
 
 ## ABOUT THE CENTER ##
 
-The Academic Advancement Center offers peer tutoring at Embry-Riddle Aeronautical University in Daytona Beach. As an Engineering Sciences Tutor, I work with students in **Statics, Solid Mechanics, Dynamics, and Engineering Drawings**. I help students connect the forces and dimensions they see on a diagram to the physical system they are analyzing.
+The Academic Advancement Center offers peer tutoring at Embry-Riddle Aeronautical University in Daytona Beach. As an Engineering Sciences Tutor, I work with students in **Statics, Solid Mechanics, Dynamics, and Engineering Drawings**. I help students strengthen their knowledge, assist them with homeworks and prepare for quizzes or exams.
 
 ## MY RESPONSIBILITIES ##
 
