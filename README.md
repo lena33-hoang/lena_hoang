@@ -130,7 +130,7 @@ I built a servo-operated drop-and-catch rig, used an accelerometer to detect the
 </p>
 
 <p>
-<a href="{{ '/ReactionTime/' | relative_url }}"><strong>View Project →</strong></a>
+<a href="{{ '/ReactionTime' | relative_url }}"><strong>View Project →</strong></a>
 </p>
 
 <hr>
