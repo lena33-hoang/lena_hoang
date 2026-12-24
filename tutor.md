@@ -42,7 +42,7 @@ I earned my **CRLA Level 1 Tutor Certificate**.
 </p>
 ---
 
-### Sample question
+## SAMPLE QUESTION ##
 
 Imagine a beam supported at both ends, with a single downward load at its midpoint. If the load moves toward the left support, how do the two support reactions change?
 
