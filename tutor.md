@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="{{ '/AAC logo.png' | relative_url }}" width="180" 
+<img src="AAC logo.png" width="300">
 </p>
 -->
 
@@ -9,11 +9,10 @@
 
 *August 2026 – Present*
 
-<!-- Uncomment after adding a tutoring photo.
 <p align="center">
-<img src="{{ '/tutoring-session.jpg' | relative_url }}" width="180" alt="Engineering sciences tutoring at Embry-Riddle">
+<img src="{{ '/tutoring.jpg' | relative_url }}" width="180" 
 </p>
--->
+
 
 ## ABOUT THE CENTER ##
 
