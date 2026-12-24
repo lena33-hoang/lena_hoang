@@ -2,15 +2,15 @@
 <p align="center">
 <img src="AAC logo.png" width="300">
 </p>
--->
+
 
 # ERAU Academic Advancement Center #
 **Engineering Sciences Tutor**
 
 *August 2026 – Present*
 
-<p align="center">
-<img src="{{ '/tutoring.jpg' | relative_url }}" width="180" 
+<p align="left">
+<img src="/tutoring.png" width="180" 
 </p>
 
 
@@ -37,9 +37,9 @@ I tutor students one-on-one and in groups. In individual sessions, I ask student
 ## CERTIFICATION ##
 
 I earned my **CRLA Level 1 Tutor Certificate**.
-
-<img src="{{ '/CRLA.png' | relative_url }}" width="180" 
-
+<p align="left">
+<img src="CRLA.png" width="250"  
+</p>
 ---
 
 ### Tutoring Sample
