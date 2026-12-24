@@ -10,7 +10,7 @@
 *August 2026 – Present*
 
 <p align="left">
-<img src="tutoring.png" width="180" 
+<img src="tutoring.png" width="250">
 </p>
 
 
