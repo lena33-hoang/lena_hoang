@@ -2,37 +2,36 @@
 
 # Human Reaction Time Measurement
 
-> *I built an Arduino-controlled drop-and-catch rig to measure how long it takes to catch a falling stick. An accelerometer tracked the stick’s motion, a touch sensor registered hand contact, and a force-sensing resistor recorded how the grip changed during the catch.*
+ > **I built an Arduino-controlled drop-and-catch rig to measure how long it takes to catch a falling stick. An accelerometer tracked the stick’s motion, a touch sensor registered hand contact, and a force-sensing resistor recorded how the grip changed during the catch.**
 ---
 
 ## PROJECT OVERVIEW
 
 How long does it take someone to catch a stick once it actually starts falling? 
 
-We mounted a servo on a wooden frame to hold the stick in the same starting position for each trial. Pressing a button on the rig commands the servo to open. The participant catches the falling stick by hand, and the Arduino sends the results to the Serial Monitor.
+To answer that question, I mounted a servo on a wooden frame to hold the stick in the same starting position for each trial and then start pressing a button on the rig commands the servo to open to drop the stick. The participant catches the falling stick by hand, and the Arduino calculates the time to sends the results to the Serial Monitor.
 
 The servo takes time to open, so we put an **accelerometer on the stick** to detect the start of free fall and the impact of the catch. The time between those events is our **drop-to-catch measurement**. It includes the participant’s hand movement. A separate **touch sensor** lets us compare that measurement with the time from the servo command to first hand contact. A **force-sensing resistor (FSR)** records how the grip changes during the first 200 ms after contact.
 
 <p align="center">
-<img src="{{ '/assets/reaction-time/prototype.jpg' | relative_url }}" width="420" alt="Wooden test frame with a servo at the top, an instrumented stick suspended below it, and control electronics at the base">
+<img src="Lframe.png" width="320"
 </p>
 
-*The working prototype. The servo at the top of the wooden frame releases the instrumented stick.*
+*Wooden test frame with a servo at the top, an instrumented stick suspended below it, and control electronics at the base*
 
 ---
 
 ## PROJECT DEMONSTRATION
 
-Watch the stick beneath the servo as the participant starts the trial and catches it. The laptop’s Serial Monitor displays the result after the catch.
 
 <p align="center">
   <video controls playsinline preload="metadata" width="360" style="max-width: 100%; height: auto;" aria-label="Working drop-and-catch system demonstration">
-    <source src="{{ '/assets/reaction-time/demo.mp4' | relative_url }}" type="video/mp4">
+    <source src="demo.mp4" type="video/mp4">
   </video>
 </p>
 
 <p align="center">
-  <a href="{{ '/assets/reaction-time/demo.mp4' | relative_url }}">Open the 22-second demonstration video (MP4)</a>
+  <a href="demo.mp4"></a>
 </p>
 
 ---
