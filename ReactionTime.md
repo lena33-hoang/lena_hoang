@@ -14,7 +14,7 @@ To answer that question, I mounted a servo on a wooden frame to hold the stick i
 The servo takes time to open, so we put an **accelerometer on the stick** to detect the start of free fall and the impact of the catch. The time between those events is our **drop-to-catch measurement**. It includes the participant’s hand movement. A separate **touch sensor** lets us compare that measurement with the time from the servo command to first hand contact. A **force-sensing resistor (FSR)** records how the grip changes during the first 200 ms after contact.
 
 <p align="center">
-<img src="Lframe.png" width="320"
+<img src="Lframe.png" width="180">
 </p>
 
 *Wooden test frame with a servo at the top, an instrumented stick suspended below it, and control electronics at the base*
