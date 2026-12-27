@@ -2,7 +2,7 @@
 
 # Human Reaction Time Measurement
 
- > ***I built an Arduino-controlled drop-and-catch rig to measure how long it takes to catch a falling stick. An accelerometer tracked the stick’s motion, a touch sensor registered hand contact, and a force-sensing resistor recorded how the grip changed during the catch.***
+> **I built an Arduino-controlled drop-and-catch rig to measure how long it takes to catch a falling stick. An accelerometer tracked the stick’s motion, a touch sensor registered hand contact, and a force-sensing resistor recorded how the grip changed during the catch.**
 ---
 
 ## PROJECT OVERVIEW
