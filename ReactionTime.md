@@ -2,7 +2,7 @@
 
 # Human Reaction Time Measurement
 
- > **I built an Arduino-controlled drop-and-catch rig to measure how long it takes to catch a falling stick. An accelerometer tracked the stick’s motion, a touch sensor registered hand contact, and a force-sensing resistor recorded how the grip changed during the catch.**
+ > ***I built an Arduino-controlled drop-and-catch rig to measure how long it takes to catch a falling stick. An accelerometer tracked the stick’s motion, a touch sensor registered hand contact, and a force-sensing resistor recorded how the grip changed during the catch.***
 ---
 
 ## PROJECT OVERVIEW
@@ -53,12 +53,9 @@ An **Arduino Mega 2560** controlled the servo and collected the sensor readings.
 The push button starts the trial, and the servo is the circuit’s mechanical output. The touch sensor and accelerometer supply the timing signals. The FSR forms part of a voltage divider so the Arduino can read changes in grip as an analog signal.
 
 <p align="center">
-  <a href="{{ '/assets/reaction-time/wiring.png' | relative_url }}">
-    <img src="{{ '/assets/reaction-time/wiring.png' | relative_url }}" width="850" style="max-width: 100%; height: auto;" alt="Breadboard wiring for the Arduino Mega 2560, release servo, push button, touch sensor, and force-sensing resistor. Open the full-size diagram.">
-  </a>
+ <img src="Reactioncircuit.png" width="340">
 </p>
 
-*Select the wiring diagram to view it at full size.*
 
 | Arduino Mega 2560 pin | Connection in our firmware |
 | --- | --- |
@@ -92,7 +89,7 @@ The Serial Monitor recorded four consecutive catches with both timing measuremen
 | 11 | 239 | 324 | 332 | 391 |
 
 <p>
-<a href="{{ '/assets/reaction-time/trial-log.png' | relative_url }}">View the original Serial Monitor output for trials 8–11 →</a>
+ <img src="Reactionoutput.png" width="240">
 </p>
 
 ### What the measurements tell us
